@@ -1,0 +1,70 @@
+2026-05-19 21:49:10.634 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-05-19 21:49:10.662 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-05-19 21:49:10.663 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-05-19 21:49:10.664 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-05-19 21:49:10.683 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-05-19 21:49:10.691 +05:30 [INF] Applying migration '20260519161853_InitialCreate'.
+2026-05-19 21:49:10.725 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [OrderItems] (
+    [OrderItemId] uniqueidentifier NOT NULL,
+    [OrderId] uniqueidentifier NOT NULL,
+    [ProductId] uniqueidentifier NOT NULL,
+    [Quantity] int NOT NULL,
+    CONSTRAINT [PK_OrderItems] PRIMARY KEY ([OrderItemId])
+);
+2026-05-19 21:49:10.733 +05:30 [ERR] Failed executing DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Orders] (
+    [OrderId] uniqueidentifier NOT NULL,
+    [UserId] uniqueidentifier NOT NULL,
+    [OrderStatus] nvarchar(max) NOT NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    CONSTRAINT [PK_Orders] PRIMARY KEY ([OrderId])
+);
+2026-05-19 21:54:53.883 +05:30 [INF] User profile is available. Using 'C:\Users\jyoti\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-19 21:54:54.032 +05:30 [INF] Now listening on: http://localhost:5028
+2026-05-19 21:54:54.033 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-19 21:54:54.033 +05:30 [INF] Hosting environment: Development
+2026-05-19 21:54:54.033 +05:30 [INF] Content root path: D:\Jyoti Code\AuthInventoryOrders Microservices\OrderService
+2026-05-19 21:54:54.969 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - -
+2026-05-19 21:54:56.251 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/_framework/aspnetcore-browser-refresh.js - -
+2026-05-19 21:54:56.255 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/_vs/browserLink - -
+2026-05-19 21:54:56.267 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/_framework/aspnetcore-browser-refresh.js - - - 200 12356 application/javascript;+charset=utf-8 8.1877ms
+2026-05-19 21:54:56.267 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - - - 200 - text/html;charset=utf-8 1307.2425ms
+2026-05-19 21:54:56.285 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 30.0591ms
+2026-05-19 21:54:56.380 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - -
+2026-05-19 21:54:56.553 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 172.8926ms
+2026-05-19 22:01:02.239 +05:30 [INF] User profile is available. Using 'C:\Users\jyoti\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-19 22:01:02.356 +05:30 [INF] Now listening on: http://localhost:5028
+2026-05-19 22:01:02.358 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-19 22:01:02.358 +05:30 [INF] Hosting environment: Development
+2026-05-19 22:01:02.358 +05:30 [INF] Content root path: D:\Jyoti Code\AuthInventoryOrders Microservices\OrderService
+2026-05-19 22:01:03.889 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - -
+2026-05-19 22:01:04.359 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/_vs/browserLink - -
+2026-05-19 22:01:04.359 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/_framework/aspnetcore-browser-refresh.js - -
+2026-05-19 22:01:04.377 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/_framework/aspnetcore-browser-refresh.js - - - 200 12356 application/javascript;+charset=utf-8 8.8125ms
+2026-05-19 22:01:04.380 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - - - 200 - text/html;charset=utf-8 496.4478ms
+2026-05-19 22:01:04.390 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 29.1684ms
+2026-05-19 22:01:04.457 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - -
+2026-05-19 22:01:04.552 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 94.6364ms
+2026-05-19 22:01:33.866 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5028/api/orders - 0
+2026-05-19 22:01:33.876 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-05-19 22:01:51.117 +05:30 [INF] User profile is available. Using 'C:\Users\jyoti\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-19 22:01:51.243 +05:30 [INF] Now listening on: http://localhost:5028
+2026-05-19 22:01:51.244 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-19 22:01:51.244 +05:30 [INF] Hosting environment: Development
+2026-05-19 22:01:51.244 +05:30 [INF] Content root path: D:\Jyoti Code\AuthInventoryOrders Microservices\OrderService
+2026-05-19 22:01:52.727 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/index.html - -
+2026-05-19 22:01:53.142 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/_framework/aspnetcore-browser-refresh.js - -
+2026-05-19 22:01:53.147 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/_vs/browserLink - -
+2026-05-19 22:01:53.178 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/_framework/aspnetcore-browser-refresh.js - - - 200 12356 application/javascript;+charset=utf-8 24.4936ms
+2026-05-19 22:01:53.191 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/index.html - - - 200 - text/html;charset=utf-8 469.1288ms
+2026-05-19 22:01:53.212 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 65.2293ms
+2026-05-19 22:01:53.252 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - -
+2026-05-19 22:01:53.347 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5028/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 95.0575ms
